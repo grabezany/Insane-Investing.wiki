@@ -1,0 +1,1 @@
+Welcome to the Insane Investing wiki! Here is where you can find everything you need to know about Insane Investing.
